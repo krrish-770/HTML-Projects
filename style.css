@@ -1,0 +1,112 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #234e70;
+}
+
+h2 {
+    text-align: center;
+    color: #456b82;
+    font-size: 18px;
+}
+
+/* Horizontal Line */
+hr {
+    border: 1px solid #b5cbd8;
+    margin: 25px 0;
+}
+
+/* Form Section */
+section {
+    background-color: white;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* Form Heading */
+section h1 {
+    color: #234e70;
+    font-size: 26px;
+}
+
+/* Paragraph */
+p {
+    text-align: center;
+    color: #666;
+}
+
+/* Labels */
+label, legend {
+    font-weight: bold;
+    color: #234e70;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    border: 1px solid #b5cbd8;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Radio and Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 10px;
+}
+
+/* Buttons */
+button {
+    background-color: #2874a6;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #154360;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+

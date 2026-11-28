@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="arith.js"> 
+        
+    </script>
+    <title>Therapist Consultation Form</title>
+</head>
+<body>
+    <h1> Mental Health </h1>
+    <h2> Mental Health is as important as our physical health. It affects how we think, feel, and behave 
+        in our daily lives.
+    </h2>
+    <hr>
+<section>
+    <h1> Therapist Consultation Form </h1>
+    <p> Please fill in the details below to request a consultation.</p>
+    <br>
+    <form action ="/register" method="POST"></form>
+    <div>
+        <label for="full-name">Full name:</label>
+        <br>
+        <input type="text"
+        id="full-name" required
+        name="fullname" placeholder="Your Full Name">
+    </div>
+    <br><br>
+    <div>
+        <label for="age"> Age:</label>
+        <br>
+        <input type="number" 
+        id="age" required
+        min="1" max="120"
+        name="Age" placeholder="Your Age">
+    </div>
+    <br><br>
+    <div>
+        <label for="email"> Email Address:</label>
+        <br>
+        <input type="email"
+        id="email" required
+        name="Email" placeholder="your @gmail.com">
+    </div>
+    <br><br>
+    <div>
+        <label for="phoneno"> Phone Number: </label>
+        <br>
+        <input type="tel" id="phoneno" required
+        name="phone-number"  >
+    </div>
+    <br><br>
+    <div>
+    <label for="date"> Preferred Consultation Date: </label>
+    <br>
+    <input type="date" id="date" name="date">
+    </div>
+    <br><br>
+    <div>
+    <label for="time"> Preferred Consultation Time: </label>
+    <br>
+    <input type="time" id="time" name="time">
+    </div>
+    <br><br>
+    <div>
+        <label for="mode"> Consultation Mode: </label>
+        <select id="mode" name="mode">
+        <option value=""> Select Mode </option> 
+        <option value="online"> Online </option>
+        <option value="In-person"> In-Person</option>
+        </div>
+        </select>   
+    </div>
+    <br><br>
+    <div>
+        <label for="describe"> Reason for consultation: </label>
+        <br>
+        <textarea id="describe" name="Description" 
+        rows="10" cols="40"
+        placeholder="Briefly describe what you would like help with."
+        ></textarea> </div>
+        <br><br>
+    <div>
+        
+            <legend> Preferred Therapist: </legend>
+            <input type="radio" id="male"
+            name="gender" value="male">
+            <label for="male"> Male </label>
+                <input type="radio" id="female"
+            name="gender" value="female">
+            <label for="female"> Female </label>
+            
+                <input type="radio" id="no-pref"
+            name="gender" value="no-preference">
+            <label for="no-pref"> No Preference
+            </label>
+        
+    </div>
+    <br><br>
+    <div>
+        <input type="checkbox" id="consent" name="consent" required>
+        <label for="consent"> I consent to being contacted regarding my consultation request.</label>
+    </div>
+    <br><br>
+    <div>
+        <button onclick="alert('This will submit your form')"> Submit </button>
+        <button onclick="alert('This will clear your form')"="reset"> Clear Form </button>
+    </div>
+</section>
+</body>
+</html>
